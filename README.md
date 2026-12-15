@@ -11,4 +11,5 @@ cadence, with bug-fix releases between them. Source lives in the main Glassy rep
 (`desktop/`).
 
 Glassy Desktop is a paid app: $24.99 once with a year of updates, or included with Clear and
-Pro yearly. Every copy starts with a 14-day trial.
+Pro yearly. There is no trial; a bought copy
+has a 14-day refund.
